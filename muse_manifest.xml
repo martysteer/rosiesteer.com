@@ -1,0 +1,39 @@
+<manifest alg="2" build="751" opt="false" iceEnabled="true">
+  <folder name="css">
+    <file name="site_global.css" crc="114823713"/>
+    <file name="index.css" crc="318971647" ref="index"/>
+  </folder>
+  <folder name="assets">
+    <folder name="rosieintro">
+      <folder name="edge_includes">
+        <file name="edge.2.0.1.min.js" crc="3914198821" mt="1380567950000"/>
+        <file name="jquery-1.7.1.min.js" crc="111770969" mt="1380567950000"/>
+      </folder>
+      <folder name="images">
+        <file name="Arrow.png" crc="148838725" mt="1380567950000"/>
+        <file name="Poster.png" crc="315753813" mt="1380567950000"/>
+        <file name="Rosemary_snowball.png" crc="3783743828" mt="1380567950000"/>
+        <file name="Scene01-SnowBG.jpg" crc="378510419" mt="1380567950000"/>
+        <file name="SnowF1.png" crc="32879155" mt="1380567950000"/>
+        <file name="SnowF2.png" crc="336730832" mt="1380567950000"/>
+        <file name="SnowF3.png" crc="3817102143" mt="1380567950000"/>
+        <file name="SnowF4.png" crc="3762139075" mt="1380567950000"/>
+      </folder>
+      <file name="howler.js" crc="190793762" mt="1380567950000"/>
+      <file name="RosieIntro_edge.js" crc="3772041437" mt="1380567950000"/>
+      <file name="RosieIntro_edgeActions.js" crc="4177305575" mt="1380567950000"/>
+      <file name="RosieIntro_edgePreload.js" crc="224157002" mt="1380567950000"/>
+      <file name="RosieIntro.html" crc="4244900786" mt="1380567950000"/>
+    </folder>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="3828297711" ref="index"/>
+    <file name="museutils.js" crc="3885830161" ref="index"/>
+    <file name="jquery.watch.js" crc="4199601726" ref="index"/>
+  </folder>
+  <folder name="images">
+    <file name="header-with-flowers.jpg" crc="3903955950" ref="index"/>
+    <file name="back-button.jpg" crc="68987946" ref="index"/>
+  </folder>
+  <file name="index.html" crc="4042041113" mt="1380973360444"/>
+</manifest>

@@ -1,0 +1,80 @@
+.html
+{
+	background-color: #373737;
+	background: -webkit-gradient(linear, left center, right center, from(#373737),color-stop(100%, #373737));
+	background: -webkit-linear-gradient(left,#373737 ,#373737 100%);
+	background: -moz-linear-gradient(left,#373737 ,#373737 100%);
+	background: -ms-linear-gradient(left,#373737 ,#373737 100%);
+	background: -o-linear-gradient(left,#373737 ,#373737 100%);
+	background: linear-gradient(to right,#373737 ,#373737 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#FF373737, endColorstr=#FF373737, GradientType=1);
+	-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF373737', endColorstr='#FF373737', GradientType=1)";
+}
+
+#page
+{
+	z-index: 1;
+	width: 768px;
+	min-height: 680px;
+	background-image: none;
+	border-style: none;
+	border-color: #E6DAE6;
+	background-color: #373737;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#page_position_content
+{
+	margin-top: -161px;
+	margin-bottom: 30px;
+}
+
+#u216
+{
+	z-index: 3;
+	width: 544px;
+	margin-left: 112px;
+	position: relative;
+}
+
+#u69
+{
+	z-index: 2;
+	width: 768px;
+	height: 541px;
+	border-width: 10px;
+	border-style: solid;
+	border-color: #FFFFF0;
+	background-color: transparent;
+	left: -10px;
+	margin-top: 5px;
+	position: relative;
+}
+
+#U146_animation
+{
+	width: 768px;
+	height: 541px;
+	border: none;
+}
+
+#u222
+{
+	z-index: 5;
+	width: 80px;
+	margin-left: 344px;
+	margin-top: 20px;
+	position: relative;
+}
+
+body
+{
+	padding-top: 161px;
+}
+
+#page .verticalspacer
+{
+	clear: both;
+}
+

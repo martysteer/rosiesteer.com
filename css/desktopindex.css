@@ -1,0 +1,50 @@
+.html
+{
+	background-color: #373737;
+	background: -webkit-gradient(linear, left center, right center, from(#373737),color-stop(100%, #373737));
+	background: -webkit-linear-gradient(left,#373737 ,#373737 100%);
+	background: -moz-linear-gradient(left,#373737 ,#373737 100%);
+	background: -ms-linear-gradient(left,#373737 ,#373737 100%);
+	background: -o-linear-gradient(left,#373737 ,#373737 100%);
+	background: linear-gradient(to right,#373737 ,#373737 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#FF373737, endColorstr=#FF373737, GradientType=1);
+	-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF373737', endColorstr='#FF373737', GradientType=1)";
+}
+
+#page
+{
+	z-index: 1;
+	background-image: none;
+	border-style: none;
+	border-color: #FFFFF0;
+	background-color: #373737;
+    position: absolute;
+    top: 0; 
+    bottom: 0;
+    left:0;
+    right:0;
+    border:2px;
+    margin: auto;
+    width: 768px;
+	height: 541px;
+}
+
+#u69
+{
+	z-index: 2;
+	width: 768px;
+	height: 541px;
+	border-width: 10px;
+	border-style: solid;
+	border-color: #FFFFF0;
+	background-color: transparent;
+	left: -10px;
+	position: relative;
+}
+
+#U71_animation
+{
+	width: 768px;
+	height: 541px;
+	border: none;
+}
